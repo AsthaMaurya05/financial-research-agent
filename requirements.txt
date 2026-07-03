@@ -1,0 +1,8 @@
+requests
+python-dotenv
+torch
+transformers
+peft
+groq
+fastapi
+uvicorn
